@@ -1,0 +1,7 @@
+@font-face {
+  font-family: Blink;
+  src: url(./BlinkObl.otf);
+}
+.font-blink {
+  font-family: 'Blink', sans-serif;
+}
